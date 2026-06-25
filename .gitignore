@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+results/
+*.out.txt
+
+!examples/cantilever_plate_100_nodes.out.txt
